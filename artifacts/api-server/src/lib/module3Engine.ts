@@ -76,7 +76,7 @@ const SERVICE_MODES = {
   mixed:    { shippingCost: 0.90, transitDays: 3, carbonMultiplier: 1.5, label: "Mixed Strategy" },
 } as const;
 
-const TARGET_COSTS = { centralized: 290000, hybrid: 320000, decentralized: 360000 } as const;
+const TARGET_COSTS = { centralized: 200000, hybrid: 480000, decentralized: 695000 } as const;
 
 const HOLDING_COST_PER_UNIT = 0.10;
 const STOCKOUT_PENALTY      = 8.00;
