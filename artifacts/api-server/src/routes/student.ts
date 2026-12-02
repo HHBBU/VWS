@@ -319,6 +319,12 @@ function extractM2Decisions(body: any): M2Decisions {
     lotSize:      validLot.includes(body.lotSize)           ? body.lotSize       : "medium",
     priorityRule: validPriority.includes(body.priorityRule) ? body.priorityRule  : "balanced",
     safetyStock:  validSS.includes(body.safetyStock)        ? body.safetyStock   : "6_dos",
+    // Improvement decisions: the engine validates each value and falls back to its default.
+    bottleneckTarget: typeof body.bottleneckTarget === "string" ? body.bottleneckTarget : undefined,
+    trainingChoice:   typeof body.trainingChoice   === "string" ? body.trainingChoice   : undefined,
+    layoutChoice:     typeof body.layoutChoice     === "string" ? body.layoutChoice     : undefined,
+    flowChoice:       typeof body.flowChoice       === "string" ? body.flowChoice       : undefined,
+    leanChoice:       typeof body.leanChoice       === "string" ? body.leanChoice       : undefined,
     justification: (body.justification || "").trim(),
   };
 }
