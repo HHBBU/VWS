@@ -61,9 +61,9 @@ const MARKDOWN_COST         = 12.00;
 const SIMULATION_DAYS       = 56;
 
 const TARGET_COSTS = {
-  standard:  65000,
-  overtime:  80000,
-  two_shift: 100000,
+  standard:  105000,
+  overtime:  115000,
+  two_shift: 135000,
 } as const;
 
 // ── v3 Work center data for bottleneck calculation ──

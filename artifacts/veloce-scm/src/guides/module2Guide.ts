@@ -266,9 +266,9 @@ Run at least three practice scenarios with different decision combinations. Stud
 
 | Capacity Mode | Target Total Cost (8 weeks) |
 |---|---|
-| Standard | ≈ €65,000 |
-| Overtime | ≈ €80,000 |
-| Two-Shift | ≈ €100,000 |
+| Standard | ≈ €105,000 |
+| Overtime | ≈ €115,000 |
+| Two-Shift | ≈ €135,000 |
 
 **Note:** In v3, total cost includes your investment costs (training + lean + capacity improvement). This is added to operating costs. Use the "Cost vs Target %" KPI to track your position.
 

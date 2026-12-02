@@ -348,9 +348,9 @@ Run at least two practice scenarios with different configurations. After each ru
 
 | Network Strategy | Target Cost (90-day) | Cost Points at 5% within target |
 |-----------------|---------------------|--------------------------------|
-| Centralized | ≈ €290,000 | 10 pts |
-| Hybrid | ≈ €320,000 | 10 pts |
-| Decentralized | ≈ €360,000 | 10 pts |
+| Centralized | ≈ €200,000 | 10 pts |
+| Hybrid | ≈ €480,000 | 10 pts |
+| Decentralized | ≈ €695,000 | 10 pts |
 
 > ⚠️ **Cost Efficiency vs Fill Rate Trade-off**
 >
