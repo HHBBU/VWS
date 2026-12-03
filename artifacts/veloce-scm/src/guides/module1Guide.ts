@@ -97,9 +97,9 @@ The simulation shows **30 months of sales history** for both products (Table 2).
 
 > **How the simulation scores the forecast**
 >
-> - Actual Month 31 demand is drawn around what the 30-month history supports, with a random spread of about 10% for SKU A and 6% for SKU B. A forecast you push away from the history to save money raises your error.
-> - Forecast error is the gap between actual demand and your forecast, as a percentage of your forecast, averaged over the two SKUs.
-> - Each run draws a new Month 31, so the same plan usually scores within a point or two from run to run, and now and then a few points lower.
+> - Actual Month 31 demand is drawn around what the 30-month history supports, with a random spread of about 10% for SKU A and 6% for SKU B. The simulation draws **20 possible Month 31s** and averages your error over all of them, so one unusual month cannot decide your score. A forecast you push away from the history to save money raises your error.
+> - Forecast error is the gap between actual demand and your forecast, as a percentage of your forecast, averaged over the two SKUs and the 20 months. Because demand varies, even a forecast that fits the history well shows some error; the report narrows that variation.
+> - Each run draws new months and new delivery events, so the same plan can score a point or two differently from run to run.
 
 ## Step 2: Check Your Material Requirements
 
@@ -309,7 +309,7 @@ Your score counts as **points**: Module 1 is worth 55 of the simulation's 165 po
 | Bill of materials (BOM) | The fabric each unit needs: 0.23 kg of cotton per Trend Tee, 0.42 kg of nylon per Core Jogger |
 | Scrap allowance | Extra material bought to cover cutting losses: 6% for cotton, 8% for nylon |
 | Coverage | Kilograms bought as a percentage of kilograms required, for each material |
-| Forecast error | The gap between actual demand and the forecast, as a percentage of the forecast |
+| Forecast error | The gap between actual demand and the forecast, as a percentage of the forecast, averaged over 20 simulated months |
 | Nearshore / offshore | Suppliers close to Porto (Portugal, Turkey) versus far away (Vietnam, Mexico) |
 | On-time rate (reliability) | The chance a delivery arrives on time: supplier rate plus transport and assurance bonuses, capped at 99% |
 | Weighted average | An average in which each line counts in proportion to its kilograms |
