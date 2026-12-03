@@ -215,7 +215,7 @@ function ResultsPanel({ result, onClose }: { result: SimResult; onClose: () => v
           { label: "Sustainability", value: `${result.kpis.avgSustainability}/5` },
           { label: "Quality", value: `${result.kpis.avgQuality}/5` },
           { label: "CO₂", value: `${result.kpis.totalCo2}` },
-          { label: "Forecast Error", value: `${result.kpis.forecastErrorPct}%` },
+          { label: "Forecast Error (avg of 20 months)", value: `${result.kpis.forecastErrorPct}%` },
           { label: "Late Deliveries", value: `${result.kpis.lateDeliveries}/${result.kpis.totalDeliveries}` },
         ].map((k) => (
           <div key={k.label} className="bg-muted/40 rounded-xl p-3 text-center border border-border/50">
@@ -233,11 +233,11 @@ function ResultsPanel({ result, onClose }: { result: SimResult; onClose: () => v
         <CardContent className="grid grid-cols-2 gap-4 text-sm">
           <div>
             <p className="text-muted-foreground">SKU A Forecast</p>
-            <p className="font-bold">{result.kpis.forecastA.toLocaleString()} → Actual: {result.kpis.actualA.toLocaleString()}</p>
+            <p className="font-bold">{result.kpis.forecastA.toLocaleString()} → Average demand (20 simulated months): {result.kpis.actualA.toLocaleString()}</p>
           </div>
           <div>
             <p className="text-muted-foreground">SKU B Forecast</p>
-            <p className="font-bold">{result.kpis.forecastB.toLocaleString()} → Actual: {result.kpis.actualB.toLocaleString()}</p>
+            <p className="font-bold">{result.kpis.forecastB.toLocaleString()} → Average demand (20 simulated months): {result.kpis.actualB.toLocaleString()}</p>
           </div>
           <div>
             <p className="text-muted-foreground">Cotton</p>

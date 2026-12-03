@@ -203,6 +203,7 @@ const DEMAND_SIGMA_B = 0.06;
 const DEMAND_SIGMA_A_WITH_REPORT = 0.07;
 const DEMAND_SIGMA_B_WITH_REPORT = 0.04;
 const BENCHMARK_A = 16809; // linear regression on Months 1-30
+const DEMAND_DRAWS = 20;   // simulated Month 31s averaged for forecast error
 const BENCHMARK_B = 9000;  // 4-month moving average, Months 27-30
 const SKU_A_COTTON_KG = 0.23;
 const SKU_B_NYLON_KG = 0.42;
@@ -315,12 +316,19 @@ export function runModule1Simulation(
 
   // Actual Month 31 demand is drawn around the data's own benchmark (regression for A, 4-year average for B),
   // not around the student's forecast, so forecast error measures how well the forecast fits the history.
-  const actualA = Math.max(1, Math.round(normalRandom(BENCHMARK_A, sigmaA * BENCHMARK_A, rand)));
-  const actualB = Math.max(1, Math.round(normalRandom(BENCHMARK_B, sigmaB * BENCHMARK_B, rand)));
-
-  const forecastErrorA = Math.abs(actualA - forecastA) / forecastA;
-  const forecastErrorB = Math.abs(actualB - forecastB) / forecastB;
-  const avgForecastError = (forecastErrorA + forecastErrorB) / 2;
+  // Forecast error is averaged over DEMAND_DRAWS simulated Month 31s, so one unusual month
+  // cannot decide the score. The KPI shows the average demand drawn and the average error.
+  let sumActualA = 0, sumActualB = 0, sumError = 0;
+  for (let k = 0; k < DEMAND_DRAWS; k++) {
+    const drawA = Math.max(1, Math.round(normalRandom(BENCHMARK_A, sigmaA * BENCHMARK_A, rand)));
+    const drawB = Math.max(1, Math.round(normalRandom(BENCHMARK_B, sigmaB * BENCHMARK_B, rand)));
+    sumActualA += drawA;
+    sumActualB += drawB;
+    sumError += (Math.abs(drawA - forecastA) / forecastA + Math.abs(drawB - forecastB) / forecastB) / 2;
+  }
+  const actualA = Math.round(sumActualA / DEMAND_DRAWS);
+  const actualB = Math.round(sumActualB / DEMAND_DRAWS);
+  const avgForecastError = sumError / DEMAND_DRAWS;
 
   // 4. MATERIAL REQUIREMENTS
   const reqCottonKg = forecastA * SKU_A_COTTON_KG * SKU_A_SCRAP_FACTOR;
