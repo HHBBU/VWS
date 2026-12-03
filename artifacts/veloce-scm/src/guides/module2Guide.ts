@@ -42,7 +42,7 @@ Module 2 opens with a banner of your Module 1 results. Two of them drive this mo
 
 > **Your Decision**
 >
-> - Enter your two forecasts in the **M2 Production Plan** sheet of the **Veloce Wear Planning Workbook** (in D2L). It shows your daily, weekly and eight-week demand.
+> - Enter your two forecasts in the **M2 Production Plan** sheet of the **Veloce Wear Planning Workbook** (student template, in D2L) and calculate your daily, weekly and eight-week demand there.
 
 ## Step 2: Build the Eight-Week Plan
 
@@ -60,7 +60,7 @@ Your **sales and operations plan (S&OP)** is the number of units of each product
 > **Your Decision**
 >
 > - Enter eight weekly quantities for SKU A and for SKU B in the simulation's S&OP planner, and the same numbers in the workbook.
-> - Check that the workbook shows your plan **within 5%** of eight-week demand and every week **within weekly capacity**.
+> - In the workbook, calculate your plan as a percentage of eight-week demand and check that it is **within 5%**, and that every week is **within weekly capacity**.
 
 ## Step 3: Choose the Capacity Mode
 
@@ -120,7 +120,7 @@ Every unit passes through four work centers. The **bottleneck** is the one your 
 | Sewing | 3.2 | 4.8 | 3,100 |
 | Packaging | 0.5 | 0.7 | 1,100 |
 
-The workbook calculates each work center's **load**: the minutes your eight-week plan needs divided by the minutes available over 56 standard days. Load above 100% means the plan needs more than the work center has.
+In the workbook, calculate each work center's **load**: the minutes your eight-week plan needs divided by the minutes available over 56 standard days. Load above 100% means the plan needs more than the work center has.
 
 **Table 7. Improvement options**
 
@@ -238,7 +238,7 @@ These are the exact rules the simulation uses.
 | No improvement, most loaded work center above 90% up to 100% | 6 |
 | No improvement, most loaded work center above 100% | 2 |
 
-Category 3 uses your plan and the standard-shift minutes in Table 6, whatever capacity mode you choose; the workbook's load column shows the same calculation.
+Category 3 uses your plan and the standard-shift minutes in Table 6, whatever capacity mode you choose; the workbook's load column uses the same calculation.
 
 **Table 15. Category 4: Lean, quality and layout (10 points, maximum 10)**
 

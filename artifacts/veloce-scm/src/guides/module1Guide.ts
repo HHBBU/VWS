@@ -90,7 +90,7 @@ The simulation shows **30 months of sales history** for both products (Table 2).
 
 > **Your Decision**
 >
-> - Open the **M1 Forecast** sheet of the **Veloce Wear Planning Workbook** (in D2L). It already holds the history and shows what each method forecasts for Month 31, so you compare methods instead of calculating them. Type the forecasts you choose in its yellow cells to see the kilograms to buy.
+> - Open the **M1 Forecast** sheet of the **Veloce Wear Planning Workbook** (student template, in D2L). It holds the history and a How note for each method. Build each method's Month 31 forecast yourself in the cells marked (your formula), compare them, and record which method fits each product. Then calculate the kilograms to buy.
 > - Enter **Forecast A** and **Forecast B** in units, and choose a **method for each SKU**.
 > - Decide whether to buy the Market Intelligence Report.
 > - After a practice run, check **Forecast Error** in the KPI panel.
@@ -103,7 +103,7 @@ The simulation shows **30 months of sales history** for both products (Table 2).
 
 ## Step 2: Check Your Material Requirements
 
-Porto buys fabric by the kilogram, not garments. The simulation converts your forecasts into kilograms using each product's bill of materials and a scrap allowance (Table 4), and shows the result under your forecasts as **Calculated Material Requirements**. You do not calculate this yourself.
+Porto buys fabric by the kilogram, not garments. The simulation converts your forecasts into kilograms using each product's bill of materials and a scrap allowance (Table 4), and shows the result under your forecasts as **Calculated Material Requirements**. Calculate it yourself in the workbook's M1 Forecast sheet too, as a check on your understanding.
 
 **Table 4. Bill of materials and scrap allowance**
 
@@ -160,7 +160,7 @@ Certifications are shown for context: ISO 9001 covers quality management, ISO 14
 > **Your Decision**
 >
 > - Add one line per supplier and material: supplier, material and kilograms.
-> - Before you spend a practice run, price the plan in the **M1 Supplier Plan** sheet of the workbook. It shows landed cost (before late penalties), the weighted averages, the number of different suppliers and your coverage.
+> - Before you spend a practice run, price the plan in the **M1 Supplier Plan** sheet of the workbook. Its How table tells you what each column needs; build the landed cost, the weighted averages and your coverage yourself, then compare them with Table 9.
 > - Check the four-criteria trade-off with the **bubble chart** in Module 1 (cotton cost per kg against quality, with bubble size for sustainability).
 
 ## Step 4: Choose Transport and Delivery Assurance
