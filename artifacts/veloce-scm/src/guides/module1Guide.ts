@@ -99,7 +99,7 @@ The simulation shows **30 months of sales history** for both products (Table 2).
 >
 > - Actual Month 31 demand is drawn around what the 30-month history supports, with a random spread of about 10% for SKU A and 6% for SKU B. A forecast you push away from the history to save money raises your error.
 > - Forecast error is the gap between actual demand and your forecast, as a percentage of your forecast, averaged over the two SKUs.
-> - Each run draws a new Month 31, so the same plan can score a point or two differently from run to run.
+> - Each run draws a new Month 31, so the same plan usually scores within a point or two from run to run, and now and then a few points lower.
 
 ## Step 2: Check Your Material Requirements
 
@@ -115,7 +115,7 @@ Porto buys fabric by the kilogram, not garments. The simulation converts your fo
 > **Your Decision**
 >
 > - Your supplier lines must add up to **at least 100%** of each requirement. Coverage below 100% for either material costs 1 validity point; below 95% costs 2 more.
-> - Round up, not down. A requirement of 3,912.4 kg entered as 3,912 leaves you just short of 100%.
+> - The figure shown is already rounded up. If you split a material across suppliers, make the lines add up to at least that figure; one kilogram short is below 100%.
 
 ## Step 3: Build Your Supplier Portfolio
 
