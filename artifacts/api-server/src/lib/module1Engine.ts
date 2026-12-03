@@ -443,12 +443,12 @@ export function runModule1Simulation(
 
   if (cottonCoverage < 1.0) {
     validationFlags.push(
-      `Cotton allocation insufficient: ${(cottonCoverage * 100).toFixed(1)}% of required`,
+      `Cotton allocation insufficient: ${(cottonCoverage * 100).toFixed(2)}% of required (round kilograms up)`,
     );
   }
   if (nylonCoverage < 1.0) {
     validationFlags.push(
-      `Nylon allocation insufficient: ${(nylonCoverage * 100).toFixed(1)}% of required`,
+      `Nylon allocation insufficient: ${(nylonCoverage * 100).toFixed(2)}% of required (round kilograms up)`,
     );
   }
 
