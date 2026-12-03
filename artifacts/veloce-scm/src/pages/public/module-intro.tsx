@@ -45,7 +45,7 @@ const moduleData: Record<string, {
     context:
       "Your Module 2 service level affects lead time variability in M3 — poor production performance creates wider delivery windows. The Interactive ROP/Q Visualizer helps you calibrate inventory policies before running the stochastic simulation.",
     keyDecisions:
-      "Network strategy · Reorder point (ROP) · Order quantity (Q) · Service mode · Forecast method",
+      "Network strategy · Reorder point (ROP) · Order quantity (Q) · Service mode",
     color: "text-violet-600",
     bg: "bg-violet-500/10",
   },

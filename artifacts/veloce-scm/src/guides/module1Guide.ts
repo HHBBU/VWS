@@ -1,83 +1,43 @@
-export const module1Guide = `# VELOCE WEAR — Supply Chain Management Simulation
-## MODULE 1: GLOBAL SOURCING & PROCUREMENT
-### Student Guidebook · 55 Points · Year 31 Forecast Cycle
-*SCM 4330: SCM Applications · Georgia Gwinnett College*
+export const module1Guide = `# Veloce Wear Simulation: Module 1 Student Guide
+*Global Sourcing and Procurement · 55 points · Learning Objective 13.1*
 
----
+**How to use this guide.** Read the Veloce Wear Introduction first; it explains the company, the three modules and how they connect. Then read this guide before you open Module 1. Each step tells you where to look (Investigate), what to weigh (Think About This) and what to enter (Your Decision). You have **4 practice runs**, and each one shows your score and KPIs. Your **final submission** is graded and locks the module. Due dates are per the dates posted in D2L.
 
-## 📧 Briefing from the CSCO — Porto Headquarters
+## The Decision This Module
 
-**From:** Sofia Costa, Chief Supply Chain Officer, Veloce Wear Porto HQ
-**To:** Global Sourcing Analyst Team | **Subject:** Year 31 Micro-Collection — Sourcing Sprint
+**Veloce Wear** is a fictional premium fast-fashion brand. It designs in Porto, Portugal, cuts, sews, finishes and packs there, and sells through 420 stores in Europe, the USA and Canada, and Asia-Pacific. Like Zara, it wins by getting new designs into stores quickly, without giving up quality or its sustainability commitments. Its mission: *Deliver new designs fast while meeting strict quality and sustainability standards.*
 
-Team —
+You are a **Global Sourcing Analyst**. Sofia Costa, the Chief Supply Chain Officer, needs a sourcing plan for next month's collection of two products: **SKU A, the Trend Tee** (cotton) and **SKU B, the Core Jogger** (nylon). Porto will not schedule production until the materials are secured.
 
-The Year 31 micro-collection window opens in eight weeks. I need a complete sourcing plan on my desk before Porto manufacturing commits to a production schedule. This is not optional — without confirmed material supply, we cannot cut a single unit.
+**The decision:** how much cotton and nylon to buy, from which suppliers, by which transport mode and with how much delivery assurance. **What is at stake:** a total landed cost of roughly €30,000 to €40,000 and whether Porto's production starts on time. **The trade-off:** the cheapest material comes from far away, with long and unreliable lead times and weaker quality and sustainability scores. Nearby suppliers are faster, more reliable and greener, but they cost more per kilogram. No supplier wins on every criterion, so your plan has to choose what to give up.
 
-Your task is clear: forecast what we need, translate it into raw-material kilograms, identify and qualify the right global suppliers, lock transport lanes, and present a total landed cost we can defend to the board. Veloce Wear does not win on cheap — we win on speed, quality, and responsibility. Your sourcing plan must reflect that.
+> **Why it matters next**
+>
+> - Your forecast becomes Module 2's demand, and your suppliers' reliability decides how often Module 2's factory loses a day to late material. A weak sourcing plan here shows up as a production problem there.
 
-One more thing: every decision you make here flows directly into production scheduling (Module 2) and distribution (Module 3). A poor sourcing call today becomes a supply crisis next quarter.
+## How You Are Graded
 
-Good luck. I am counting on you. — **Sofia**
+The simulation scores your final submission out of 55 points in five categories. Each category's exact thresholds are in the Full Rubric near the end of this guide.
 
----
+**Table 1. Module 1 scoring categories**
 
-## 🏭 Company Overview & Your Role
-
-Veloce Wear is a premium fast-fashion apparel company inspired by Zara's ability to launch new designs quickly while protecting quality, brand reputation, and sustainability commitments. All production runs through the Porto Manufacturing Campus in Portugal.
-
-| Store Network | HQ / Production | Your SKUs | Your Role |
-|---|---|---|---|
-| 420 stores globally (EU · USA/Canada · APAC) | Porto, Portugal (cut · sew · finish · pack) | SKU A: Trend Tee · SKU B: Core Jogger | Global Sourcing Analyst — Procurement & Supplier Mgmt Team |
-
-**Veloce Wear Mission:** *"Deliver new designs fast while meeting strict quality and sustainability standards."*
-
-Your sourcing plan will be evaluated against five real-world criteria:
-
-| Criterion | Why It Matters at Veloce Wear |
-|---|---|
-| Cost | Total landed cost shapes profitability and board reporting |
-| Lead Time | Porto must receive materials before production windows close |
-| Reliability | Late material = delayed launch = missed market window |
-| Quality | Premium positioning + rework cost avoidance |
-| Sustainability | ESG commitments, brand trust, certifications required by retail partners |
-
----
-
-## 📋 How to Use This Guidebook
-
-Each step follows the same three-part pattern:
-
-| Icon | What It Means | Your Action |
+| Category | Points | What earns the points |
 |---|---|---|
-| 🔍 INVESTIGATE | Where to look — in the simulation or in the data tables | Examine the information; do not skip this |
-| 💡 THINK ABOUT THIS | Questions to guide your analysis | Answer these mentally or in notes before deciding |
-| ✍️ YOUR DECISION | What you must enter or submit in the simulation | Make your choice; it will be graded |
+| 1. Forecasting and planning | 15 | A forecast close to actual Month 31 demand, with a method that fits each product's pattern |
+| 2. Supplier selection (four-criteria score) | 12 | A portfolio that balances lead time, reliability, sustainability and cost |
+| 3. Cost and reliability trade-offs | 12 | Low total landed cost and high on-time reliability |
+| 4. Mission alignment | 8 | High average quality and sustainability |
+| 5. Validity and justification | 8 | Complete material coverage with no errors (5) and a written justification (3) |
+| Total | 55 |  |
 
-⚠️ **Important: Practice Runs vs. Final Submission**
-You may run the simulation as many times as you like for practice — only your Final Submission is graded. Use practice runs to test your decisions and observe how KPIs change before you commit. Read every KPI carefully after each practice run.
+## Step 1: Forecast Month 31 Demand
 
----
+The simulation shows **30 months of sales history** for both products (Table 2). Your first decision is a forecast for **Month 31** for each SKU and a **forecasting method** for each. The two products behave differently, so they may need different methods.
 
----
+**Table 2. Monthly demand history (units)**
 
-## STEP 1 — Demand Forecasting: What Will We Need in Year 31?
-
-You have 30 years of annual sales history for both SKUs. Your job is to forecast Year 31 demand for each product. The method you choose matters — not every product behaves the same way.
-
-### 🔍 Open Module 1 in the Simulation — Examine the 30-Year History
-
-- Look at the historical demand chart for **SKU A (Trend Tee)**. Does demand go up, go down, stay flat, or fluctuate randomly?
-- Look at the chart for **SKU B (Core Jogger)**. How does its pattern differ from SKU A?
-- Use the data table below to examine the numbers in detail — look at early years vs. recent years.
-- Calculate the difference between consecutive years for each SKU. What do you notice?
-
-### Historical Demand Data — 30 Years
-
-Study this table carefully. Your forecast must be based on what the data actually shows.
-
-| Year | SKU A (Trend Tee) | SKU B (Core Jogger) |
-|------|-------------------|---------------------|
+| Month | SKU A Trend Tee | SKU B Core Jogger |
+|---|---|---|
 | 1 | 8,100 | 9,150 |
 | 2 | 8,450 | 8,750 |
 | 3 | 8,700 | 8,900 |
@@ -108,361 +68,257 @@ Study this table carefully. Your forecast must be based on what the data actuall
 | 28 | 16,050 | 9,000 |
 | 29 | 16,350 | 9,200 |
 | 30 | 16,700 | 9,000 |
-| **31** | **(your forecast)** | **(your forecast)** |
 
-### Forecasting Methods Available
+**Table 3. Forecasting methods in the simulation**
 
-The simulation offers three methods. Choose the one that best fits each SKU's pattern.
-
-| Method | Best For | How It Works |
+| Method | Fits demand that | How it works |
 |---|---|---|
-| Linear Regression | Demand with a consistent upward or downward trend over time | Fits a straight line through all data points; extrapolates to Year 31 |
-| Moving Average (4-Year) | Stable demand that fluctuates around a relatively constant mean | Averages the most recent 4 years to smooth out noise |
-| Exponential Smoothing | Trend-following with more weight on recent observations | Exponentially decays older data; responsive to recent shifts |
+| Linear regression | Rises or falls by a steady amount each month | Fits a straight line through all 30 months and extends it to Month 31 |
+| Moving average (4-month) | Moves up and down around a steady level | Averages the last four months |
+| Exponential smoothing | Shifts, with recent months mattering most | Weights recent months more heavily than older ones |
 
-### 💡 Think About This
+> **Investigate**
+>
+> - Open Module 1 and look at the history chart and table for each SKU. Does demand climb, fall or move within a band?
+> - Compare the first months with the last months. How much has each SKU changed?
 
-- For SKU A: Does demand increase by roughly the same amount each year, or does it accelerate/decelerate? Which method captures this pattern?
-- For SKU B: Is demand growing, shrinking, or hovering in a band? Which method is appropriate when there is no clear trend?
-- If you were a production planner, would you rather over-forecast or under-forecast? What are the risks of each error direction?
-- The simulation offers an optional Market Intelligence Report (€10,000). When might that investment be worth it — and when would it not be?
+> **Think About This**
+>
+> - A moving average trails a trend: if demand climbs every month, the average of the last four months is already behind. Which SKU does that hurt?
+> - If you over-forecast, you buy material you do not need; if you under-forecast, Porto runs short. Which error costs Veloce Wear more for a fast-fashion collection?
+> - The **Market Intelligence Report** costs €10,000 and narrows how far actual demand can stray from the trend (SKU A from 10% to 7%, SKU B from 6% to 4%). It can lift your forecasting points, but it adds €10,000 to the landed cost that Categories 2 and 3 score. Is the trade worth it?
 
-### ✍️ Enter Your Forecast in the Simulation
+> **Your Decision**
+>
+> - Open the **M1 Forecast** sheet of the **Veloce Wear Planning Workbook** (in D2L). It already holds the history and shows what each method forecasts for Month 31, so you compare methods instead of calculating them. Type the forecasts you choose in its yellow cells to see the kilograms to buy.
+> - Enter **Forecast A** and **Forecast B** in units, and choose a **method for each SKU**.
+> - Decide whether to buy the Market Intelligence Report.
+> - After a practice run, check **Forecast Error** in the KPI panel.
 
-- **Forecast_A** — Your Year 31 unit demand forecast for SKU A (Trend Tee)
-- **Forecast_B** — Your Year 31 unit demand forecast for SKU B (Core Jogger)
-- **Forecast Method** — Select the method you used (Linear Regression, Moving Average 4-Year, or Exponential Smoothing)
-- **Market Report** — Decide whether to purchase the €10,000 report (check the box if yes)
+> **How the simulation scores the forecast**
+>
+> - Actual Month 31 demand is drawn around what the 30-month history supports, with a random spread of about 10% for SKU A and 6% for SKU B. A forecast you push away from the history to save money raises your error.
+> - Forecast error is the gap between actual demand and your forecast, as a percentage of your forecast, averaged over the two SKUs.
+> - Each run draws a new Month 31, so the same plan can score a point or two differently from run to run.
 
-After a practice run, examine the Forecast Error % in the KPI dashboard — how accurate was your method?
+## Step 2: Check Your Material Requirements
 
----
+Porto buys fabric by the kilogram, not garments. The simulation converts your forecasts into kilograms using each product's bill of materials and a scrap allowance (Table 4), and shows the result under your forecasts as **Calculated Material Requirements**. You do not calculate this yourself.
 
-## STEP 2 — Raw-Material Requirements: Translating Units to Kilograms
+**Table 4. Bill of materials and scrap allowance**
 
-Porto manufacturing does not buy finished garments — it buys raw materials. Your forecast (units) must be converted to kilograms using the Bill of Materials (BOM) and factory scrap rates. You must order enough material to cover both production requirements and waste.
-
-### 🔍 Examine the BOM & Scrap Data
-
-- Each SKU requires a specific weight of fabric per unit — this is the **BOM factor**.
-- The Porto factory loses a percentage of raw material during cutting and sewing — this is **scrap**.
-- If you order exactly the production requirement without accounting for scrap, the factory will run short before the last units are produced.
-
-| SKU | Product Name | Material | BOM (kg/unit) | Scrap Rate | Multiplier |
-|---|---|---|---|---|---|
-| SKU A | Trend Tee | Premium Cotton | 0.23 kg | 6% | × 1.06 |
-| SKU B | Core Jogger | Nylon-Spandex | 0.42 kg | 8% | × 1.08 |
-
-### 📐 Material Requirement Formula
-
-- **Cotton kg required = Forecast_A × 0.23 × 1.06**
-- **Nylon kg required = Forecast_B × 0.42 × 1.08**
-
-Apply your Year 31 forecast values to these formulas. The result is the minimum you must procure from suppliers.
-
-### 💡 Think About This
-
-- Calculate both kg requirements using your forecasts from Step 1. Write them down before proceeding.
-- What happens if your total supplier allocations fall below the calculated kg requirement? (Check: what does the simulation flag?)
-- The system requires ≥ 95% coverage. Is ordering exactly 100% of your requirement safe given that late deliveries may occur?
-
----
-
-## STEP 3 — Supplier Selection: Building Your MCDA Portfolio
-
-You have eight global suppliers to choose from. You are not required to use all of them — but you must build a portfolio that performs well across four weighted criteria, not just cost. This is Multi-Criteria Decision Analysis (MCDA) in action.
-
-### 🔍 Open the 3D Bubble Chart in the Simulation
-
-- The **X-axis** shows cost per kg — lower is cheaper.
-- The **Y-axis** shows quality score — higher means fewer defects and better consistency.
-- The **bubble SIZE** represents sustainability — larger = more sustainable.
-- The **bubble COLOR** shows region: green = nearshore (Portugal/Turkey), purple = offshore (Vietnam/Mexico).
-- **Hover** over each supplier to see their certifications, lead time, and reliability %.
-- Look for the 'sweet spot' — suppliers in the upper portion of the chart (high quality) with large bubbles (high sustainability) at an acceptable cost.
-
-### Supplier Reference Table
-
-Use this data along with the simulation's bubble chart to evaluate your options.
-
-| ID | Supplier | Country | Cotton €/kg | Nylon €/kg | Lead Time | On-Time Delivery | Quality (1–5) | Sust. (1–5) | Certifications |
-|---|---|---|---|---|---|---|---|---|---|
-| PT1 | Lusitex Premium | Portugal | — | 3.55 | 5 days | 97% | 4.4 | 4.6 | ISO9001, ISO14001, OEKO-TEX |
-| PT2 | PortoWeave Organic | Portugal | 3.85 | — | 6 days | 96% | 4.8 | 4.7 | ISO9001, ISO14001, GOTS, OEKO-TEX |
-| TR1 | Anatolia Mills | Turkey | 3.20 | — | 8 days | 94% | 3.8 | 4.0 | ISO9001, ISO14001 |
-| TR2 | Bosporus Textiles | Turkey | — | 3.35 | 9 days | 95% | 4.1 | 4.2 | ISO9001, ISO14001, OEKO-TEX |
-| VN1 | Saigon Spinners | Vietnam | 2.85 | — | 28 days | 88% | 3.2 | 3.6 | ISO9001 |
-| VN2 | Hanoi EcoWeave | Vietnam | — | 3.05 | 30 days | 90% | 4.0 | 3.8 | ISO9001, ISO14001, OEKO-TEX |
-| MX1 | Monterrey KnitWorks | Mexico | 3.10 | — | 24 days | 91% | 3.5 | 3.7 | ISO9001 |
-| MX2 | Yucatan SustainTex | Mexico | — | 3.25 | 26 days | 92% | 4.2 | 3.9 | ISO9001, ISO14001 |
-
-**Certification Guide:**
-- **ISO 9001** — Quality management system standard
-- **ISO 14001** — Environmental management system standard
-- **OEKO-TEX** — Tests for harmful substances in textiles
-- **GOTS** — Global Organic Textile Standard (only PT2 holds this certification)
-
-### The Four MCDA Criteria Your Portfolio Is Evaluated On
-
-The simulation scores your supplier portfolio on four weighted criteria. You must think about all four — not just cost.
-
-| Criterion | Weight | What to Investigate |
-|---|---|---|
-| Responsiveness | 25% | How quickly can your chosen suppliers deliver to Porto? Evaluate lead times across your portfolio. How does transport mode affect this? |
-| Reliability | 30% | What is the combined on-time delivery rate of your portfolio? How does spreading risk across multiple suppliers affect your exposure if one fails? |
-| Sustainability | 25% | What is the weighted average sustainability score of your allocations? Do your suppliers hold the certifications Veloce Wear's retail partners require? |
-| Cost | 20% | Is your total landed cost competitive? Cost matters — but it is the lowest-weighted criterion. Sacrificing the other three to minimize cost is not a winning strategy. |
-
-⚠️ **Reliability Note:** Reliability is the highest-weighted criterion. It reflects BOTH the on-time rates of individual suppliers AND how many suppliers you use. A single-supplier strategy concentrates risk — the engine rewards portfolios that show resilience through diversification.
-
-### 💡 Think About This
-
-- If you rely on a single supplier for 100% of cotton requirements, what happens if that supplier misses a delivery? How does the simulation penalize this?
-- Nearshore suppliers (PT, TR) have shorter lead times but higher cost per kg. Offshore suppliers (VN, MX) are cheaper but take 24–30 days. Which matters more for Veloce Wear's fast-fashion model?
-- Look at the sustainability scores for the cheapest suppliers vs. the most expensive. Is the gap significant? How does this affect the Mission Alignment score (Category 4)?
-- GOTS certification is only held by one supplier. If Veloce Wear's retail partners require it, how does that constrain your options?
-- How many suppliers should you use? Think about the trade-off between diversification benefit (reduced risk) and the administrative cost of managing more supplier relationships.
-
-### ✍️ Enter Your Supplier Allocations in the Simulation
-
-For each supplier you select, you must enter: **Supplier ID**, **Material type** (cotton or nylon), **kg ordered**, **Transport mode**, **Assurance package**, and **Number of batches**.
-
-- Your total cotton allocation across all suppliers must cover your cotton kg requirement (from Step 2).
-- Your total nylon allocation must cover your nylon kg requirement.
-- After each practice run, check: Are you receiving validation flags? Is your total coverage ≥ 95%?
-- Run multiple scenarios — compare a nearshore-heavy vs offshore-heavy portfolio in the KPI dashboard.
-
----
-
-## STEP 4 — Logistics Decisions: Transport, Batching & Risk
-
-For every supplier allocation, you must choose a transport mode, an assurance package, and a batching strategy. These decisions directly affect your total landed cost, lead time, reliability, and carbon footprint.
-
-### 🔍 Examine the Transport Modes in the Simulation
-
-- Open the transport mode selection panel for each allocation.
-- Note which modes are available for nearshore vs. offshore suppliers — they are **NOT interchangeable**.
-- Compare cost per kg, average transit time, CO₂ index, and the reliability uplift each mode provides.
-- Look at the KPI dashboard after a practice run — which cost component is largest: material or transport?
-
-### Transport Mode Reference
-
-| Mode | Allowed Region | Cost (€/kg) | Transit Time | CO₂ Index | Reliability Uplift |
-|---|---|---|---|---|---|
-| Truck | **Nearshore only** (Portugal, Turkey) | 0.18 | 2–5 days | 2 | +0% |
-| Rail | **Nearshore only** (Portugal, Turkey) | 0.12 | 4–8 days | 1 | +1% |
-| Ocean | **Offshore only** (Vietnam, Mexico) | 0.08 | 18–35 days | 3 | +0% |
-| Air | **Offshore only** (Vietnam, Mexico) | 0.95 | 4–9 days | 9 | +2% |
-
-### Assurance Packages
-
-Assurance packages increase on-time delivery probability at a cost premium applied to your material price per kg. Reliability is capped at 99%.
-
-| Package | Price Premium | Reliability Boost | Use Case |
+| Product | Material | Fabric per unit | Scrap allowance |
 |---|---|---|---|
-| Standard | +0% | +0% | Default — no additional cost or protection |
-| Priority | +3% | +4% | Recommended for key suppliers or riskier offshore lanes |
-| Premium | +6% | +8% | Maximum protection; reserve for mission-critical allocations |
+| SKU A Trend Tee | Cotton | 0.23 kg | 6% |
+| SKU B Core Jogger | Nylon | 0.42 kg | 8% |
 
-### Batching Strategy
+> **Your Decision**
+>
+> - Your supplier lines must add up to **at least 100%** of each requirement. Coverage below 100% for either material costs 1 validity point; below 95% costs 2 more.
+> - Round up, not down. A requirement of 3,912.4 kg entered as 3,912 leaves you just short of 100%.
 
-You can split each supplier order into 1, 2, or 4 batches. Each batch carries an admin/ordering cost of €200. Each batch is independently tested for on-time delivery.
+## Step 3: Build Your Supplier Portfolio
 
-| Batches | Admin Cost | Risk Profile | Consideration |
-|---|---|---|---|
-| 1 | €200 | All-or-nothing — if this batch is late, 100% of your allocation is delayed | Simple, lowest admin cost; highest concentration risk |
-| 2 | €400 | If one batch is late, ~50% of allocation is still on time | Balanced approach for moderate-risk lanes |
-| 4 | €800 | Late deliveries affect only ~25% of allocation per event | Maximum flexibility; significant admin overhead |
+Eight qualified suppliers can sell you **either material** (Table 5). Four are **nearshore** (Portugal and Turkey) and ship by truck or rail; four are **offshore** (Vietnam and Mexico) and ship by ocean or air. Quality and sustainability are scored out of 5.
 
-### 💡 Think About This
+**Table 5. Qualified suppliers**
 
-- For a nearshore supplier with 97% on-time delivery: does adding a Priority assurance package meaningfully change your risk? Is the 3% premium justified?
-- Ocean freight has the lowest CO₂ index AND the lowest cost per kg. But look at transit time. What happens to your production schedule if Porto is waiting 28–35 days for materials?
-- Air freight is 10× more expensive than ocean per kg. When would it be worth the cost? Under what conditions would you use it?
-- If you use 4 batches from an offshore supplier with 88% reliability: how many batches would you expect to arrive late? Calculate: (1 – 0.88) × 4 batches × €500 penalty. Is that cost in your budget?
-- What is the total transport cost if you ship 4,000 kg via truck at €0.18/kg vs. rail at €0.12/kg? How does that affect your total landed cost?
+| Supplier | Country | Cotton €/kg | Nylon €/kg | Lead time (days) | On-time rate | Quality | Sustainability |
+|---|---|---|---|---|---|---|---|
+| PT1 Lusitex Premium | Portugal | 3.55 | 5.10 | 5 | 97% | 4.6 | 4.4 |
+| PT2 PortoWeave Organic | Portugal | 3.85 | 5.25 | 6 | 96% | 4.7 | 4.8 |
+| TR1 Anatolia Mills | Turkey | 3.20 | 4.95 | 8 | 94% | 4.0 | 3.8 |
+| TR2 Bosporus Textiles | Turkey | 3.35 | 5.05 | 9 | 95% | 4.2 | 4.1 |
+| VN1 Saigon Spinners | Vietnam | 2.85 | 4.70 | 28 | 88% | 3.6 | 3.2 |
+| VN2 Hanoi EcoWeave | Vietnam | 3.05 | 4.85 | 30 | 90% | 3.8 | 4.0 |
+| MX1 Monterrey KnitWorks | Mexico | 3.10 | 4.60 | 24 | 91% | 3.7 | 3.5 |
+| MX2 Yucatan SustainTex | Mexico | 3.25 | 4.75 | 26 | 92% | 3.9 | 4.2 |
 
-### ✍️ Set Logistics Parameters for Each Allocation
+**Table 6. Supplier certifications**
 
-- For every supplier allocation: select **Transport Mode** (check eligibility — nearshore vs. offshore)
-- Select **Assurance Package** (Standard / Priority / Premium)
-- Select **Number of Batches** (1 / 2 / 4)
-- After a practice run, review the KPI dashboard: What is your total CO₂ index? How many late deliveries occurred? What was the late penalty €?
-- Experiment: try a high-assurance vs. low-assurance version of the same plan and compare the cost and reliability KPIs.
-
----
-
-## STEP 5 — KPI Review & Iteration: Refine Before You Submit
-
-Before your Final Submission, run at least two practice scenarios and compare the KPI dashboards. The KPIs below are what the grading engine uses — understanding them is key to optimizing your score.
-
-### 🔍 After Each Practice Run — Read Every KPI Dashboard Metric
-
-- **Total Procurement Cost (€)** — includes material + transport + admin + report + late penalties
-- **Forecast Error %** — how close was your forecast to the simulated actual demand?
-- **Average Lead Time** (weighted by kg) — how quickly will Porto receive all materials?
-- **Average Reliability %** (weighted by kg) — what proportion of batches arrived on time?
-- **Average Quality Score** (1–5 scale) — portfolio-weighted supplier quality
-- **Average Sustainability Score** (1–5 scale) — portfolio-weighted sustainability
-- **Total CO₂ Index** — carbon footprint of your transport choices
-- **Cotton Coverage % and Nylon Coverage %** — did you order enough material?
-- **Late Deliveries** — how many batches were flagged as late?
-
-### KPI Targets to Guide Your Iteration
-
-| KPI | Direction | Investigation Question |
-|---|---|---|
-| Total Procurement Cost | Lower is better — but not at all costs | Is your cost driven by materials, transport, or penalties? Which lever has the most impact? |
-| Forecast Error % | Lower is better | Does your forecasting method fit the demand pattern? Try recalculating manually. |
-| Avg Reliability % | Higher is better | Which of your supplier/transport combinations is pulling the average down? |
-| Avg Quality Score | Higher is better — examine 1–5 scale | Which supplier in your portfolio has the lowest quality score? How much volume did you assign them? |
-| Avg Sustainability Score | Higher is better — examine 1–5 scale | Are your offshore allocations lowering the portfolio average? Can you rebalance? |
-| Material Coverage | Must be ≥ 95% | Calculate: total kg allocated ÷ kg required. Are you meeting the minimum threshold? |
-| Late Deliveries | Lower is better | Which batches are being flagged? Is it a reliability issue or a batching strategy issue? |
-
-### 💡 Think About This
-
-- Compare your two best practice runs side by side. Which KPIs improved and which got worse? What trade-off did you make?
-- If your reliability is high but your cost is high, which levers can you pull to reduce cost without significantly dropping reliability?
-- If your sustainability score is below target, which allocations are responsible? Can you shift some volume to a higher-sustainability supplier?
-- Is your justification text explaining your trade-offs? Mentioning specific criteria, supplier names, and cost/risk reasoning? The justification counts toward your grade.
-
-### ✍️ Final Submission Checklist
-
-- ✅ Forecast_A and Forecast_B entered (Year 31 values)
-- ✅ Forecasting method selected
-- ✅ Market Report decision confirmed
-- ✅ All supplier allocations entered with kg, transport, assurance, and batches
-- ✅ Cotton kg coverage ≥ 95% of requirement
-- ✅ Nylon kg coverage ≥ 95% of requirement
-- ✅ No invalid transport mode flags (check nearshore vs. offshore constraints)
-- ✅ Justification written — minimum 500 characters, covers your trade-off reasoning across all five criteria
-- ✅ Click FINAL SUBMISSION — this locks Module 1 and triggers Module 2 access
-
----
-
-## 📊 Grading Rubric — 55 Points Total
-
-The simulation auto-scores your Final Submission across five categories. Understanding each category helps you prioritize where to focus your iteration efforts.
-
-### Category 1 — Forecasting & Planning Logic (15 pts)
-
-Your forecast is compared against a simulated actual demand value generated by the engine. The score is based on how close your forecast came to that actual value (forecast error %).
-
-| Forecast Error % | Points |
+| Supplier | Certifications |
 |---|---|
-| ≤ 5% | 15 |
-| 5–10% | 12 |
-| 10–15% | 9 |
-| > 15% | 6 |
+| PT1, TR2, VN2 | ISO 9001, ISO 14001, OEKO-TEX |
+| PT2 | ISO 9001, ISO 14001, GOTS, OEKO-TEX |
+| TR1, MX2 | ISO 9001, ISO 14001 |
+| VN1, MX1 | ISO 9001 |
 
-**+1 bonus** if method = Linear Regression or Exponential Smoothing (capped at 15).
+Certifications are shown for context: ISO 9001 covers quality management, ISO 14001 environmental management, OEKO-TEX tests textiles for harmful substances and GOTS certifies organic fibre. The simulation does not score certifications directly.
 
-*Investigation Tip: Use the simulation's KPI dashboard after practice runs to observe your forecast error %. Does your chosen method consistently produce low error? If not, revisit your forecast value or method selection.*
+**How the portfolio is measured.** Lead time, on-time rate, quality and sustainability are each averaged across your lines, **weighted by kilograms**: a line carrying most of the material counts most. The four-criteria score in Category 2 weighs **reliability 30%, responsiveness (lead time) 25%, sustainability 25% and cost 20%**.
 
----
+**Number of suppliers.** The reliability criterion gives full credit for **2 to 4 different suppliers**, less for 5 or more and less still for one. Buying cotton and nylon from the same supplier counts as one supplier.
 
-### Category 2 — Supplier Selection / MCDA (12 pts)
+**Volume discounts** apply per line: cotton 2% from 20,000 kg and 4% from 50,000 kg; nylon 2% from 10,000 kg and 4% from 25,000 kg. This collection needs only a few thousand kilograms of each material, so a discount would mean buying far more than you need.
 
-Your supplier portfolio is evaluated on four weighted criteria using the MCDA framework. You must perform well across all four — no single criterion drives the entire score.
+> **Think About This**
+>
+> - Which single supplier is cheapest? What does it give up on lead time, on-time rate, quality and sustainability?
+> - A 4.2 average is the top band for both quality and sustainability. Which suppliers can keep your weighted averages there?
+> - Splitting a material across two suppliers spreads the risk. Does a second line also raise your cost or lower your averages?
 
-| Criterion | Weight | What the Engine Evaluates |
+> **Your Decision**
+>
+> - Add one line per supplier and material: supplier, material and kilograms.
+> - Before you spend a practice run, price the plan in the **M1 Supplier Plan** sheet of the workbook. It shows landed cost (before late penalties), the weighted averages, the number of different suppliers and your coverage.
+> - Check the four-criteria trade-off with the **bubble chart** in Module 1 (cotton cost per kg against quality, with bubble size for sustainability).
+
+## Step 4: Choose Transport and Delivery Assurance
+
+Each line also needs a **transport mode** and an **assurance package**. Nearshore suppliers ship by truck or rail; offshore suppliers ship by ocean or air.
+
+**Table 7. Transport modes**
+
+| Mode | For | Cost per kg | Transit (days) | On-time bonus | CO2 index per kg |
+|---|---|---|---|---|---|
+| Truck | Nearshore | €0.18 | 2 to 5 | None | 2 |
+| Rail | Nearshore | €0.12 | 4 to 8 | +1 point | 1 |
+| Ocean | Offshore | €0.08 | 18 to 35 | None | 3 |
+| Air | Offshore | €0.95 | 4 to 9 | +2 points | 9 |
+
+**Table 8. Assurance packages**
+
+| Package | Material price | On-time bonus |
 |---|---|---|
-| Responsiveness | 25% | Weighted average lead time of your portfolio (driven by supplier location + transport mode) |
-| Reliability | 30% | Composite of: your suppliers' on-time delivery rates AND the number of alternative suppliers in your portfolio (diversification) |
-| Sustainability | 25% | Weighted average sustainability score (1–5) across all your allocations |
-| Cost | 20% | Your total procurement cost relative to cost benchmarks |
+| Standard | No premium | None |
+| Priority | +3% | +4 points |
+| Premium | +6% | +8 points |
 
-⚠️ **Reliability is the highest-weighted criterion.** It reflects BOTH the on-time rates of individual suppliers AND how many suppliers you use. A single-supplier strategy concentrates risk — the engine rewards portfolios that show resilience through diversification.
+A line's on-time rate is the supplier's rate plus the transport and assurance bonuses, capped at 99%. For example, TR2 (95%) shipped by rail (+1) with Priority (+4) delivers on time 99% of the time, while VN1 (88%) by ocean with Standard stays at 88%.
 
----
+The lead-time score uses the **supplier's** lead time in Table 5; the transport mode changes cost, the on-time rate and CO2, not that score. The **CO2 index** (kilograms times the mode's index) appears in your KPIs but is not scored; you report it in your justification.
 
-### Category 3 — Logistics Trade-offs: Cost + Reliability (12 pts)
+> **Think About This**
+>
+> - Rail is both cheaper and more reliable than truck for nearshore suppliers. When would truck still make sense?
+> - Air rescues an offshore supplier's reliability, but at about twelve times the ocean cost and three times its CO2. When is that worth paying?
+> - Is Priority assurance on an already reliable supplier money well spent, or does it matter more on a weaker one?
 
-This category scores the direct cost and reliability outcomes of your logistics decisions. Score = Cost Sub-score (0–6) + Reliability Sub-score (0–6).
+## Step 5: Set the Number of Batches
 
-**Cost Sub-score:**
+Each line can arrive in **1, 2 or 4 batches**. Every batch adds a **€200 ordering cost**, and every batch is a separate delivery with its own chance of arriving late; each late batch costs a **€500 penalty**. In this simulation more batches never make a delivery more reliable.
 
-| Threshold | Points |
+> **Your Decision**
+>
+> - Choose the number of batches for each line. If you choose more than one, explain in your justification what Veloce Wear gains in return.
+
+## Step 6: Read Your KPIs and Iterate
+
+Your **total landed cost** is material (after assurance premiums and any discounts), plus transport, plus €200 per batch, plus €500 per late batch, plus €10,000 if you bought the report. The KPI panel also shows weighted lead time, on-time rate, quality, sustainability, CO2, forecast error and late deliveries.
+
+**Table 9. KPI levels that earn full points**
+
+| KPI | Full points at | Category |
+|---|---|---|
+| Forecast error | 5% or less | 1 |
+| Weighted lead time | Under 8 days | 2 |
+| Weighted on-time rate | 96% or higher | 2 and 3 |
+| Total landed cost | Under €30,000 | 2 and 3 |
+| Weighted quality | 4.2 or higher | 4 |
+| Weighted sustainability | 4.2 or higher | 2 and 4 |
+| Material coverage | 100% or more of each material | 5 |
+
+No plan earns full points on every line of Table 9; that is the trade-off. A strong plan typically scores about 49 to 52. Use your practice runs to see which criterion each change helps and which it hurts, then keep the plan whose trade-off you can defend.
+
+## Step 7: Write Your Justification
+
+Your justification is part of your submission and is graded. The simulation awards up to 3 points by length (500 characters or more for full points), and your instructor reads every justification. Your instructor may lower these points when a justification is AI-written or leaves out any of the three required parts.
+
+> **Your justification must include**
+>
+> - **Your numbers:** your forecasts and methods, total landed cost, weighted on-time rate, quality, sustainability and CO2, taken from your KPI panel.
+> - **Your trade-off:** which criterion you gave up for which, and why that fits Veloce Wear's mission.
+> - **The link forward:** how your forecast and supplier reliability will affect production in Module 2.
+
+**AI use.** You may use AI only to check grammar and sentence clarity. AI may not choose your decisions, write your justification or supply any number. End your justification with one line stating whether and how you used AI.
+
+## Full Rubric
+
+These are the exact rules the simulation uses. Weighted averages are weighted by kilograms.
+
+**Table 10. Category 1: Forecasting and planning (15 points)**
+
+| Average forecast error | Points |
 |---|---|
-| Total procurement cost < €30,000 | 6 |
-| Total procurement cost < €35,000 | 5 |
-| Total procurement cost < €40,000 | 4 |
-| Total procurement cost ≥ €40,000 | 2 |
+| 5% or less | 15 |
+| Over 5% to 10% | 12 |
+| Over 10% to 15% | 9 |
+| Over 15% | 6 |
+| Bonus: either SKU uses linear regression or exponential smoothing | +1 (maximum 15) |
 
-**Reliability Sub-score:**
+**Table 11. Category 2: Supplier selection, four-criteria score (12 points)**
 
-| Threshold | Points |
+| Criterion (weight) | Measure | Bands (points) |
+|---|---|---|
+| Responsiveness (25%) | Weighted supplier lead time | Under 8 days 3.0; 8 to 18 days 1.8; over 18 days 0.6 |
+| Reliability (30%) | Half from number of different suppliers, half from weighted on-time rate | Suppliers: 2 to 4 full, 5 or more 75%, 1 supplier 58%. On-time: 96%+ full, 94%+ 83%, 92%+ 50%, lower 33%. Maximum 3.6 |
+| Sustainability (25%) | Weighted sustainability | 4.2+ 3.0; 4.0+ 2.1; 3.5+ 1.2; lower 0.6 |
+| Cost (20%) | Total landed cost | Under €30,000 2.4; under €35,000 1.8; under €40,000 1.2; higher 0.5 |
+| Category score | Sum of the four, rounded | Maximum 12 |
+
+**Table 12. Category 3: Cost and reliability trade-offs (12 points)**
+
+| Measure | Bands (points) |
 |---|---|
-| Weighted average reliability ≥ 96% | 6 |
-| Weighted average reliability ≥ 94% | 5 |
-| Weighted average reliability ≥ 92% | 3 |
-| Weighted average reliability < 92% | 2 |
+| Total landed cost (6) | Under €30,000 6; under €35,000 5; under €40,000 4; higher 2 |
+| Weighted on-time rate (6) | 96%+ 6; 94%+ 5; 92%+ 3; lower 2 |
 
-*Investigation Tip: These two sub-scores often conflict — high reliability usually requires either nearshore suppliers (higher cost) or assurance packages (price premium). Use practice runs to find the combination that scores well on both simultaneously.*
+**Table 13. Category 4: Mission alignment (8 points)**
 
----
-
-### Category 4 — Mission Alignment: Quality + Sustainability (8 pts)
-
-Score = Quality sub-score (0–4) + Sustainability sub-score (0–4). Both use the same banding.
-
-| Sub-score | Avg Quality ≥ | Avg Sustainability ≥ |
-|---|---|---|
-| 4 pts | 4.2 | 4.2 |
-| 3 pts | 4.0 | 4.0 |
-| 2 pts | 3.5 | 3.5 |
-| 1 pt | Below 3.5 | Below 3.5 |
-
-*Investigation Tip: Check each supplier's quality and sustainability scores in the reference table. Your portfolio score is the kg-weighted average — a large allocation to a low-scoring supplier pulls your average down more than a small allocation. The bubble chart is the fastest way to spot low-sustainability suppliers visually.*
-
----
-
-### Category 5 — Data Validity + Justification (8 pts)
-
-Validity (0–5 pts) + Justification quality (0–3 pts).
-
-| Component | Scoring Logic |
+| Measure | Bands (points) |
 |---|---|
-| Validity | Start with 5 points. Subtract 1 point per validation flag (floor = 0). Subtract additional 2 points if cotton OR nylon coverage < 95%. |
-| Justification | ≥ 500 characters = 3 pts · ≥ 300 characters = 2 pts · ≥ 150 characters = 1 pt · < 150 characters = 0 pts |
+| Weighted quality (4) | 4.2+ 4; 4.0+ 3; 3.5+ 2; lower 1 |
+| Weighted sustainability (4) | 4.2+ 4; 4.0+ 3; 3.5+ 2; lower 1 |
 
-**What Makes a Strong Justification:**
-A high-scoring justification addresses all five sourcing criteria — not just cost. Strong justifications typically explain:
-- **WHY** you chose specific suppliers (referencing quality, sustainability, lead time, certifications)
-- **HOW** your transport choices balance cost, speed, and carbon footprint
-- **WHAT TRADE-OFFS** you made and why (e.g., accepting higher cost for better reliability)
-- **HOW** your plan aligns with Veloce Wear's mission (fast delivery + quality + sustainability)
-- **WHY** you chose your forecasting method for each SKU
+**Table 14. Category 5: Validity and justification (8 points)**
 
----
+| Part | Rule |
+|---|---|
+| Validity (5) | Starts at 5. Minus 1 for each problem flagged: a material below 100% coverage, an invalid supplier, material or transport mode, a missing forecast. Minus 2 more if either material is below 95%. Minimum 0 |
+| Justification (3) | 500 characters or more 3; 300 or more 2; 150 or more 1. Your instructor may lower these points (Step 7) |
 
-### Final Grade Mapping
+Your score counts as **points**: Module 1 is worth 55 of the simulation's 165 points.
 
-| Letter Grade | Points Required | Performance Level |
+## Before You Submit
+
+- Each SKU has a forecast and its own method, and you can say why that method fits its history.
+- Cotton and nylon are each covered at 100% or more, rounded up.
+- You used 2 to 4 different suppliers, and every line has a transport mode, an assurance package and a number of batches.
+- You compared at least two different portfolios in your practice runs.
+- Your justification has your numbers, your trade-off and the link to Module 2, and ends with your AI-use line.
+- You have read your last practice run's KPIs and know which criterion you gave up.
+
+## How Module 1 Feeds Modules 2 and 3
+
+**Table 15. What carries forward**
+
+| Module 1 result | Where it is used | Effect |
 |---|---|---|
-| A | ≥ 51 / 55 | Excellent — strong performance across all five categories |
-| B | ≥ 45 / 55 | Good — minor weaknesses in one or two categories |
-| C | ≥ 38 / 55 | Satisfactory — significant room for improvement |
-| D | ≥ 30 / 55 | Below expectations |
-| F | < 30 / 55 | Insufficient — review all categories and resubmit if allowed |
+| Forecast A and B | Module 2 production planning | Becomes Module 2's demand: forecast ÷ 30 units a day over an eight-week plan |
+| Weighted on-time rate | Module 2 production | A lower rate means more days when late material cuts Porto's output |
+| Weighted lead time | Module 2 context panel | Shown as the material lead time Porto plans around |
+| Forecast A and B | Module 3 distribution | Sets the demand your distribution network must serve |
+
+## Key Terms
+
+**Table 16. Key terms**
+
+| Term | Meaning in Module 1 |
+|---|---|
+| Total landed cost | Everything paid to get material to Porto: material, assurance premium, transport, batch ordering, late penalties and the report |
+| Bill of materials (BOM) | The fabric each unit needs: 0.23 kg of cotton per Trend Tee, 0.42 kg of nylon per Core Jogger |
+| Scrap allowance | Extra material bought to cover cutting losses: 6% for cotton, 8% for nylon |
+| Coverage | Kilograms bought as a percentage of kilograms required, for each material |
+| Forecast error | The gap between actual demand and the forecast, as a percentage of the forecast |
+| Nearshore / offshore | Suppliers close to Porto (Portugal, Turkey) versus far away (Vietnam, Mexico) |
+| On-time rate (reliability) | The chance a delivery arrives on time: supplier rate plus transport and assurance bonuses, capped at 99% |
+| Weighted average | An average in which each line counts in proportion to its kilograms |
+| Assurance package | A price premium paid to a supplier for more reliable delivery |
+| Batch | One delivery of a line's material; each adds €200 and its own risk of a €500 late penalty |
+| Multi-criteria decision analysis (MCDA) | Scoring options on several weighted criteria at once; Category 2 uses four |
+| CO2 index | Kilograms shipped times the transport mode's emissions index; reported, not scored |
+| Market Intelligence Report | A €10,000 study that narrows the spread of actual demand |
 
 ---
-
-## How Module 1 Connects to Modules 2 & 3
-
-Your final submission becomes input data for subsequent modules. Decisions you lock here cannot be changed later.
-
-| Your M1 Decision | Impact on Module 2 (Operations) | Impact on Module 3 (Distribution) |
-|---|---|---|
-| Long supplier lead times | Production start is delayed → MRP must buffer or reschedule | Finished goods arrive later → distribution windows shrink |
-| Low reliability / frequent late deliveries | Material shortages force partial production runs | Service level drops; expediting costs spike |
-| Low-quality materials | Higher rework rate → effective capacity reduced | More defective finished goods flagged at distribution |
-| High-cost transport choices | Inbound cost added to product cost baseline | Less margin buffer available for distribution network design |
-
----
-
-*"Every kilogram you procure, every supplier you qualify, and every lane you open is the foundation of everything else. Module 1 is not a warm-up — it is the supply chain." — Sofia Costa, CSCO*
-
-*Module 1 Student Guidebook — Veloce Wear SCM Simulation · v3*
+*Dr. Hasan Uvet, Associate Professor of SCM, Georgia Gwinnett College.*
 `;

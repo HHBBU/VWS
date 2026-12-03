@@ -524,9 +524,9 @@ export default function Module3Page() {
                     <SelectValue />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="standard">Standard Ground — €0.75/unit · 5d · 1× carbon</SelectItem>
-                    <SelectItem value="express">Express Air — €1.10/unit · 2d · 2.5× carbon</SelectItem>
-                    <SelectItem value="mixed">Mixed Strategy — €0.90/unit · 3d · 1.5× carbon</SelectItem>
+                    <SelectItem value="standard">Standard Ground — €0.75/unit sold · 1× carbon</SelectItem>
+                    <SelectItem value="express">Express Air — €1.10/unit sold · 2.5× carbon</SelectItem>
+                    <SelectItem value="mixed">Mixed Strategy — €0.90/unit sold · 1.5× carbon</SelectItem>
                   </SelectContent>
                 </Select>
               </div>

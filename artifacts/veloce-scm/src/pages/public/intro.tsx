@@ -116,7 +116,7 @@ export default function Intro() {
             <AlertTriangle className="w-5 h-5 text-red-500" /> Practice vs Final Submission
           </h2>
           <p className="text-base text-muted-foreground leading-relaxed mb-3">
-            <strong className="text-foreground">Practice runs:</strong> Unlimited. Instant feedback (score + KPI dashboard). Use them to test strategies and improve. All runs are saved.
+            <strong className="text-foreground">Practice runs:</strong> 4 per module. Each shows your score and KPI dashboard. Use them to test strategies and improve. All runs are saved.
           </p>
           <p className="text-base text-muted-foreground leading-relaxed">
             <strong className="text-foreground">Final submission:</strong> One attempt only. Once you click Submit Final, the module locks permanently — no resubmissions. Your score appears on the dashboard and the next module unlocks.
