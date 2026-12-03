@@ -179,10 +179,12 @@ function M1Banner({ ctx }: { ctx: M1Context }) {
               <div className="bg-white rounded p-2 text-center border border-blue-100">
                 <div className="text-xs text-slate-500">Forecast SKU A</div>
                 <div className="font-bold text-blue-700">{fmt(ctx.forecastA)} /mo</div>
+                <div className="text-xs text-slate-500">≈ {fmt(Math.round(ctx.forecastA / 30))} units/day of demand</div>
               </div>
               <div className="bg-white rounded p-2 text-center border border-blue-100">
                 <div className="text-xs text-slate-500">Forecast SKU B</div>
                 <div className="font-bold text-blue-700">{fmt(ctx.forecastB)} /mo</div>
+                <div className="text-xs text-slate-500">≈ {fmt(Math.round(ctx.forecastB / 30))} units/day of demand</div>
               </div>
             </div>
           </div>
