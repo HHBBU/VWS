@@ -1,7 +1,7 @@
 /**
- * Historical demand data for Module 1 — Static 30-Year Dataset
- * Matches the student guide's table exactly (Years 1–30).
- * Students forecast Year 31.
+ * Historical demand data for Module 1 — Static 30-Month Dataset
+ * Matches the student guide's table exactly (Months 1–30).
+ * Students forecast Month 31.
  */
 
 export interface HistoricalDataPoint {
