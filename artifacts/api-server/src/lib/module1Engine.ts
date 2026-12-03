@@ -571,8 +571,9 @@ export function runModule1Simulation(
   );
 
   let letterGrade: string;
-  if (totalScore >= 51) letterGrade = "A";
-  else if (totalScore >= 45) letterGrade = "B";
+  // Same bands as Modules 2 and 3.
+  if (totalScore >= 50) letterGrade = "A";
+  else if (totalScore >= 44) letterGrade = "B";
   else if (totalScore >= 38) letterGrade = "C";
   else if (totalScore >= 30) letterGrade = "D";
   else letterGrade = "F";
