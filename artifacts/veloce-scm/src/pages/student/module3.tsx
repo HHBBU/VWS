@@ -171,13 +171,6 @@ function generateRopqData(rop: number, q: number, dailyDemand: number, avgLeadTi
 
 // ─── Helper: letter-grade colour ─────────────────────────────────────────────
 
-function gradeColor(grade: string) {
-  if (grade === "A") return "text-emerald-600";
-  if (grade === "B") return "text-blue-600";
-  if (grade === "C") return "text-amber-600";
-  return "text-red-600";
-}
-
 // ─── Module 3 Page ────────────────────────────────────────────────────────────
 
 export default function Module3Page() {
@@ -276,12 +269,12 @@ export default function Module3Page() {
         if (type === "final") {
           toast({
             title: "🎓 Course Complete!",
-            description: `Module 3 submitted — score ${data.score}/55 (${data.letterGrade})`,
+            description: `Module 3 submitted — score ${data.score}/55`,
           });
         } else {
           toast({
             title: "Practice run complete",
-            description: `Score: ${data.score}/55 (${data.letterGrade}) — keep improving!`,
+            description: `Score: ${data.score}/55 — keep improving!`,
           });
         }
       } catch (err: any) {
@@ -706,7 +699,7 @@ export default function Module3Page() {
             className="space-y-4"
           >
             {/* Score header */}
-            <Card className={`border-2 ${result.letterGrade === "A" ? "border-emerald-400" : result.letterGrade === "B" ? "border-blue-400" : result.letterGrade === "C" ? "border-amber-400" : "border-red-400"}`}>
+            <Card className="border-2 border-emerald-400">
               <CardContent className="pt-5 pb-4">
                 <div className="flex items-center justify-between">
                   <div>
@@ -716,9 +709,6 @@ export default function Module3Page() {
                     <p className="text-4xl font-bold text-gray-900">
                       {result.score}
                       <span className="text-xl text-gray-400">/55</span>
-                      <span className={`text-2xl ml-3 font-bold ${gradeColor(result.letterGrade)}`}>
-                        {result.letterGrade}
-                      </span>
                     </p>
                   </div>
                   <div className="text-right">

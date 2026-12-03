@@ -150,9 +150,6 @@ function BubbleTooltip({ active, payload }: any) {
 
 function ResultsPanel({ result, onClose }: { result: SimResult; onClose: () => void }) {
   const pct = (n: number, max: number) => Math.round((n / max) * 100);
-  const gradeColor = result.letterGrade === "A" ? "text-green-500" :
-    result.letterGrade === "B" ? "text-blue-500" :
-    result.letterGrade === "C" ? "text-yellow-500" : "text-red-500";
 
   return (
     <motion.div
@@ -178,7 +175,6 @@ function ResultsPanel({ result, onClose }: { result: SimResult; onClose: () => v
             <div className="text-center">
               <div className="text-5xl font-black text-primary">{result.score}</div>
               <div className="text-muted-foreground text-sm">/ 55 pts</div>
-              <div className={`text-2xl font-bold mt-1 ${gradeColor}`}>{result.letterGrade}</div>
             </div>
           </div>
         </CardContent>
@@ -396,7 +392,7 @@ export default function Module1Page() {
       setShowResults(true);
       queryClient.invalidateQueries({ queryKey: getGetModuleDataQueryKey("M1") });
       queryClient.invalidateQueries({ queryKey: getGetStudentDashboardQueryKey() });
-      toast({ title: "Module 1 Submitted!", description: `Final score: ${data.score}/55 pts — Grade: ${data.letterGrade}` });
+      toast({ title: "Module 1 Submitted!", description: `Final score: ${data.score}/55 pts` });
     } catch (e: any) {
       toast({ variant: "destructive", title: "Error", description: e.message });
     } finally {
