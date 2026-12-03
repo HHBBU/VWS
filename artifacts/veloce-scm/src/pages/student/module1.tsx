@@ -330,8 +330,9 @@ export default function Module1Page() {
   const [showResults, setShowResults] = useState(false);
 
   // ── Computed material requirements ──
-  const cottonKg = forecastA ? (parseFloat(forecastA) * 0.23 * 1.06).toFixed(0) : null;
-  const nylonKg = forecastB ? (parseFloat(forecastB) * 0.42 * 1.08).toFixed(0) : null;
+  // Rounded up, so a student who enters the figure shown is fully covered.
+  const cottonKg = forecastA ? String(Math.ceil(parseFloat(forecastA) * 0.23 * 1.06 - 1e-9)) : null;
+  const nylonKg = forecastB ? String(Math.ceil(parseFloat(forecastB) * 0.42 * 1.08 - 1e-9)) : null;
 
   const buildPayload = useCallback(() => {
     return {
