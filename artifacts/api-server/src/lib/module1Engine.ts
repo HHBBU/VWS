@@ -202,8 +202,8 @@ const DEMAND_SIGMA_A = 0.10;
 const DEMAND_SIGMA_B = 0.06;
 const DEMAND_SIGMA_A_WITH_REPORT = 0.07;
 const DEMAND_SIGMA_B_WITH_REPORT = 0.04;
-const BENCHMARK_A = 16809; // linear regression on Years 1-30
-const BENCHMARK_B = 9000;  // 4-year moving average, Years 27-30
+const BENCHMARK_A = 16809; // linear regression on Months 1-30
+const BENCHMARK_B = 9000;  // 4-month moving average, Months 27-30
 const SKU_A_COTTON_KG = 0.23;
 const SKU_B_NYLON_KG = 0.42;
 const SKU_A_SCRAP_FACTOR = 1.06;
@@ -313,7 +313,7 @@ export function runModule1Simulation(
   const sigmaA = hasReport ? DEMAND_SIGMA_A_WITH_REPORT : DEMAND_SIGMA_A;
   const sigmaB = hasReport ? DEMAND_SIGMA_B_WITH_REPORT : DEMAND_SIGMA_B;
 
-  // Actual Year 31 demand is drawn around the data's own benchmark (regression for A, 4-year average for B),
+  // Actual Month 31 demand is drawn around the data's own benchmark (regression for A, 4-year average for B),
   // not around the student's forecast, so forecast error measures how well the forecast fits the history.
   const actualA = Math.max(1, Math.round(normalRandom(BENCHMARK_A, sigmaA * BENCHMARK_A, rand)));
   const actualB = Math.max(1, Math.round(normalRandom(BENCHMARK_B, sigmaB * BENCHMARK_B, rand)));
