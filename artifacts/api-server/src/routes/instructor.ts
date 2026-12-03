@@ -214,6 +214,17 @@ router.get("/analytics", requireInstructor, async (req: Request, res: Response) 
   );
 });
 
+// The final submission stores the student's justification; the export includes it for review.
+function justificationOf(submissionJson: string | null | undefined): string {
+  if (!submissionJson) return "";
+  try { return String(JSON.parse(submissionJson)?.decisions?.justification ?? ""); } catch { return ""; }
+}
+
+// Quote a free-text value for CSV (commas, quotes and line breaks stay inside one cell).
+function csvText(value: string): string {
+  return '"' + value.replace(/"/g, '""') + '"';
+}
+
 router.get("/gradebook/export", requireInstructor, async (req: Request, res: Response) => {
   const students = await db
     .select()
@@ -223,7 +234,7 @@ router.get("/gradebook/export", requireInstructor, async (req: Request, res: Res
   const allSubmissions = await db.select().from(moduleSubmissionsTable);
 
   const lines: string[] = [
-    "Name,Email,Student_ID,Section,M1_Score,M1_Submitted,M2_Score,M2_Submitted,M3_Score,M3_Submitted,Total_Points",
+    "Name,Email,Student_ID,Section,M1_Score,M1_Submitted,M2_Score,M2_Submitted,M3_Score,M3_Submitted,Total_Points,M1_Justification,M2_Justification,M3_Justification",
   ];
 
   for (const student of students) {
@@ -247,6 +258,9 @@ router.get("/gradebook/export", requireInstructor, async (req: Request, res: Res
         m3Score,
         m3?.submittedAt?.toISOString() ?? "",
         m1Score + m2Score + m3Score,
+        csvText(justificationOf(m1?.submissionJson)),
+        csvText(justificationOf(m2?.submissionJson)),
+        csvText(justificationOf(m3?.submissionJson)),
       ].join(","),
     );
   }
