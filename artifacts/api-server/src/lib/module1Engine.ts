@@ -418,8 +418,10 @@ export function runModule1Simulation(
     }
   }
 
-  const numSuppliersUsed = allocations.filter((a) => (a.kg || 0) > 0).length;
-  if (numSuppliersUsed === 0) validationFlags.push("No supplier allocations provided");
+  const activeLines = allocations.filter((a) => (a.kg || 0) > 0);
+  if (activeLines.length === 0) validationFlags.push("No supplier allocations provided");
+  // Diversification counts different suppliers, not lines: buying both materials from one supplier is one supplier.
+  const numSuppliersUsed = new Set(activeLines.map((a) => a.supplierId)).size;
 
   if (hasReport) totalOrderCost += MARKET_REPORT_COST;
 
