@@ -232,7 +232,7 @@ function SopChart({
         </CardTitle>
         <CardDescription>
           Production bars update as you type. Red reference line = weekly capacity limit (
-          {fmt(weeklyCapacity)} units/week for {capacityMode.replace("_", "-")} mode).
+          {fmt(weeklyCapacity)} units/week for {capacityMode.replace("_", "-")} mode, before any bottleneck upgrade).
           {anyOver && (
             <span className="text-red-600 font-medium ml-1">
               ⚠ Some weeks exceed capacity — reduce targets or upgrade capacity mode.
@@ -410,6 +410,7 @@ function ResultsPanel({ result }: { result: SimResult }) {
               // v3 new KPI tiles
               { label: "Cost vs Target", value: costVsTargetLabel, highlight: (result.kpis.costVsTargetPct ?? 999) <= 5 },
               { label: "True Bottleneck", value: bottleneckName, highlight: false },
+              { label: "Weekly Output Capacity", value: fmt(result.kpis.weeklyCapacity), highlight: false },
               { label: "Scrap/Rework Cost", value: euro(result.kpis.scrapReworkCost), highlight: false },
               { label: "Total Investment", value: euro(result.kpis.totalInvestmentCost), highlight: false },
             ].map(({ label, value, highlight }) => (
@@ -841,7 +842,7 @@ export default function Module2Page() {
                   </div>
                 </div>
                 <div className="bg-slate-100 rounded p-2 text-center">
-                  <div className="text-slate-500">Weekly Capacity</div>
+                  <div className="text-slate-500">Weekly Capacity (before upgrades)</div>
                   <div className="font-bold">
                     {((CAPACITY_DAILY[capacityMode] ?? 800) * 7).toLocaleString()}
                   </div>
@@ -876,7 +877,7 @@ export default function Module2Page() {
                     </SelectContent>
                   </Select>
                   <p className="text-xs text-slate-500">
-                    Weekly capacity: {((CAPACITY_DAILY[capacityMode] ?? 800) * 7).toLocaleString()} units
+                    Weekly capacity: {((CAPACITY_DAILY[capacityMode] ?? 800) * 7).toLocaleString()} units before any bottleneck upgrade
                   </p>
                 </div>
 

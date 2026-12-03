@@ -178,6 +178,7 @@ export interface M2SimulationResult {
     endingInventoryA: number;
     endingInventoryB: number;
     weeklyCapacity: number;
+    effectiveDailyCapacity: number;
     // v3 new KPIs
     scrapReworkCost: number;
     trainingCost: number;
@@ -255,6 +256,22 @@ export function runModule2Simulation(
   const layoutEffect = LAYOUT_EFFECTS[layoutKey] ?? { changeover_factor: 1.0 };
 
   const capacityImprovementCost = improveCfg.cost;
+
+  // ── Bottleneck relief: an upgrade raises daily output only if it relieves the
+  // work center that limits output. Each work center's unit capacity uses the
+  // product mix of the student's own plan; plant output scales with the tightest one.
+  const planA = sopPlanA.reduce((s, x) => s + x, 0);
+  const planB = sopPlanB.reduce((s, x) => s + x, 0);
+  const shareA = planA + planB > 0 ? planA / (planA + planB) : 0.65;
+  let baseLimit = Infinity, upgradedLimit = Infinity;
+  for (const [wcName, wc] of Object.entries(WORK_CENTERS)) {
+    const unitsPerDay = wc.capacity_min_day / (shareA * wc.sam_a + (1 - shareA) * wc.sam_b);
+    const mult = improveCfg.work_center === wcName ? improveCfg.multiplier : 1.0;
+    baseLimit = Math.min(baseLimit, unitsPerDay);
+    upgradedLimit = Math.min(upgradedLimit, unitsPerDay * mult);
+  }
+  const bottleneckRelief = baseLimit > 0 ? upgradedLimit / baseLimit : 1.0;
+  const effectiveDailyCapacity = Math.floor(dailyCapacity * bottleneckRelief);
   const trainingCost             = trainingCfg.cost;
   const leanCost                 = leanCfg.cost;
 
@@ -321,15 +338,15 @@ export function runModule2Simulation(
     const totalPlanned = plannedA + plannedB;
     let actualA: number, actualB: number;
 
-    if (totalPlanned > dailyCapacity) {
+    if (totalPlanned > effectiveDailyCapacity) {
       if (priorityRule === "priority_a") {
-        actualA = Math.min(plannedA, dailyCapacity);
-        actualB = Math.min(plannedB, Math.max(0, dailyCapacity - actualA));
+        actualA = Math.min(plannedA, effectiveDailyCapacity);
+        actualB = Math.min(plannedB, Math.max(0, effectiveDailyCapacity - actualA));
       } else if (priorityRule === "priority_b") {
-        actualB = Math.min(plannedB, dailyCapacity);
-        actualA = Math.min(plannedA, Math.max(0, dailyCapacity - actualB));
+        actualB = Math.min(plannedB, effectiveDailyCapacity);
+        actualA = Math.min(plannedA, Math.max(0, effectiveDailyCapacity - actualB));
       } else {
-        const scale = dailyCapacity / totalPlanned;
+        const scale = effectiveDailyCapacity / totalPlanned;
         actualA = Math.floor(plannedA * scale);
         actualB = Math.floor(plannedB * scale);
       }
@@ -399,7 +416,7 @@ export function runModule2Simulation(
   const serviceLevel   = totalDemand > 0 ? ((totalDemand - totalStockouts) / totalDemand) * 100 : 0;
 
   const totalProduction = totalProductionA + totalProductionB;
-  const totalCap        = dailyCapacity * SIMULATION_DAYS;
+  const totalCap        = effectiveDailyCapacity * SIMULATION_DAYS;
   const capacityUtil    = totalCap > 0 ? (totalProduction / totalCap) * 100 : 0;
 
   const targetCost = TARGET_COSTS[capacityMode];
@@ -507,7 +524,7 @@ export function runModule2Simulation(
   else                                   justScore = 2;
 
   // Validity flags (informational only — not scored in v3)
-  const weeklyCapacity = dailyCapacity * 7;
+  const weeklyCapacity = effectiveDailyCapacity * 7;
   const validationFlags: string[] = [];
   for (let w = 0; w < 8; w++) {
     const wTotal = sopPlanA[w] + sopPlanB[w];
@@ -580,6 +597,7 @@ export function runModule2Simulation(
       endingInventoryA:       inventoryA,
       endingInventoryB:       inventoryB,
       weeklyCapacity,
+      effectiveDailyCapacity,
       // v3 new KPIs
       scrapReworkCost:         Math.round(scrapReworkCost),
       trainingCost:            Math.round(trainingCost),
