@@ -40,7 +40,7 @@ Module 3 plans **one combined stock** of both products. You set one reorder poin
 
 > **Your Decision**
 >
-> - Enter your two forecasts in the **M3 Inventory Policy** sheet of the **Veloce Wear Planning Workbook** (in D2L). It shows your daily and annual demand.
+> - Enter your two forecasts in the **M3 Inventory Policy** sheet of the **Veloce Wear Planning Workbook** (student template, in D2L) and calculate your daily and annual demand there.
 
 ## Step 2: Choose the Distribution Network
 
@@ -90,7 +90,7 @@ Each time stock falls to the reorder point, the network orders **Q** units. Larg
 
 > **Your Decision**
 >
-> - The workbook's M3 sheet calculates the EOQ for one combined order from these inputs. Enter that Q or a value you can defend.
+> - Calculate the EOQ for one combined order in the workbook's M3 sheet; its How column gives each step. Enter that Q or a value you can defend.
 > - Plan one combined order. Adding a separate EOQ for each product gives a number about 40% too high.
 
 ## Step 5: Set Safety Stock and the Reorder Point (ROP)
@@ -110,7 +110,7 @@ The **reorder point** is the stock level that triggers a new order. It must cove
 
 > **Your Decision**
 >
-> - Choose your network and service level in the workbook. It shows lead-time demand, safety stock and the reorder point; enter the ROP in the simulation.
+> - Choose your network and service level in the workbook, then calculate lead-time demand, safety stock and the reorder point there. Enter the ROP in the simulation.
 > - Recalculate whenever you change the network: the lead time, and so the reorder point, changes with it.
 
 > **Think About This**
