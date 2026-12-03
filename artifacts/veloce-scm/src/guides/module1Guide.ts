@@ -222,7 +222,7 @@ No plan earns full points on every line of Table 9; that is the trade-off. A str
 
 ## Step 7: Write Your Justification
 
-Your justification is part of your submission and is graded. The simulation awards up to 3 points by length (500 characters or more for full points), and your instructor reads every justification. Your instructor may lower these points when a justification is AI-written or leaves out any of the three required parts.
+Your justification is part of your submission and is graded. The simulation awards up to 3 points by length (500 characters or more for full points), and your instructor then regrades it. These points can go up or down: a short justification that covers all three required parts can earn full points, and one that is AI-written or leaves out a part loses points.
 
 > **Your justification must include**
 >
@@ -275,7 +275,7 @@ These are the exact rules the simulation uses. Weighted averages are weighted by
 | Part | Rule |
 |---|---|
 | Validity (5) | Starts at 5. Minus 1 for each problem flagged: a material below 100% coverage, an invalid supplier, material or transport mode, a missing forecast. Minus 2 more if either material is below 95%. Minimum 0 |
-| Justification (3) | 500 characters or more 3; 300 or more 2; 150 or more 1. Your instructor may lower these points (Step 7) |
+| Justification (3) | 500 characters or more 3; 300 or more 2; 150 or more 1. Your instructor regrades these points, up or down (Step 7) |
 
 Your score counts as **points**: Module 1 is worth 55 of the simulation's 165 points.
 

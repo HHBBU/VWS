@@ -139,7 +139,7 @@ A strong plan typically scores about 52 to 55 in any of the three networks.
 
 ## Step 7: Write Your Justification
 
-Your justification is part of your submission and is graded. The simulation awards up to 3 points by length (400 characters or more for full points), and your instructor reads every justification. Your instructor may lower these points when a justification is AI-written or leaves out any of the three required parts.
+Your justification is part of your submission and is graded. The simulation awards up to 3 points by length (400 characters or more for full points), and your instructor then regrades it. These points can go up or down: a short justification that covers all three required parts can earn full points, and one that is AI-written or leaves out a part loses points.
 
 > **Your justification must include**
 >
@@ -173,7 +173,7 @@ These are the exact rules the simulation uses. The reference values use the aver
 | Measure | Bands (points) |
 |---|---|
 | Network (5) | Fill rate 90%+ with hybrid or decentralized 5; 90%+ with centralized 4; below 85% with centralized 2; otherwise 3 |
-| Justification (3) | 400 characters or more 3; 250 or more 2; 100 or more 1; shorter 0. Your instructor may lower these points (Step 7) |
+| Justification (3) | 400 characters or more 3; 250 or more 2; 100 or more 1; shorter 0. Your instructor regrades these points, up or down (Step 7) |
 
 **Table 11. Category 4: Validity (2 points)**
 

@@ -197,7 +197,7 @@ A strong plan typically scores about 52 to 55. Use your practice runs to change 
 
 ## Step 8: Write Your Justification
 
-Your justification is part of your submission and is graded. The simulation awards up to 5 points by length (500 characters or more for full points), and your instructor reads every justification. Your instructor may lower these points when a justification is AI-written or leaves out any of the three required parts.
+Your justification is part of your submission and is graded. The simulation awards up to 5 points by length (500 characters or more for full points), and your instructor then regrades it. These points can go up or down: a short justification that covers all three required parts can earn full points, and one that is AI-written or leaves out a part loses points.
 
 > **Your justification must include**
 >
@@ -257,7 +257,7 @@ Category 3 uses your plan and the standard-shift minutes in Table 6, whatever ca
 | 300 or more | 4 |
 | Shorter | 2 |
 
-Your instructor may lower the justification points (Step 8). Your score counts as **points**: Module 2 is worth 55 of the simulation's 165 points.
+Your instructor regrades the justification points, up or down (Step 8). Your score counts as **points**: Module 2 is worth 55 of the simulation's 165 points.
 
 ## Before You Submit
 
