@@ -146,13 +146,6 @@ function euro(n: number | undefined | null): string {
   return `€${Math.round(n).toLocaleString()}`;
 }
 
-function gradeColor(grade: string) {
-  if (grade === "A") return "text-green-600";
-  if (grade === "B") return "text-blue-600";
-  if (grade === "C") return "text-yellow-600";
-  return "text-red-600";
-}
-
 // ─── Sub-components ───────────────────────────────────────────────────────────
 
 function M1Banner({ ctx }: { ctx: M1Context }) {
@@ -310,9 +303,6 @@ function ResultsPanel({ result }: { result: SimResult }) {
                 <div className="text-3xl font-bold">
                   {result.score}
                   <span className="text-lg text-slate-500">/{result.maxScore}</span>
-                </div>
-                <div className={`text-xl font-bold ${gradeColor(result.letterGrade)}`}>
-                  Grade {result.letterGrade}
                 </div>
               </div>
             </div>

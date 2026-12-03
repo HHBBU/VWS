@@ -34,13 +34,6 @@ function gradeColor(grade: string): string {
   return "text-red-600";
 }
 
-function gradeBg(grade: string): string {
-  if (grade === "A") return "bg-green-100 text-green-700 border-green-200";
-  if (grade === "B") return "bg-blue-100 text-blue-700 border-blue-200";
-  if (grade === "C") return "bg-yellow-100 text-yellow-700 border-yellow-200";
-  return "bg-red-100 text-red-700 border-red-200";
-}
-
 export function RunHistoryPanel({ runs, maxScore = 55 }: RunHistoryPanelProps) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -139,7 +132,6 @@ export function RunHistoryPanel({ runs, maxScore = 55 }: RunHistoryPanelProps) {
                   <th className="text-left py-2 px-3 font-medium text-muted-foreground">Run</th>
                   <th className="text-left py-2 px-3 font-medium text-muted-foreground">Date / Time</th>
                   <th className="text-center py-2 px-3 font-medium text-muted-foreground">Score</th>
-                  <th className="text-center py-2 px-3 font-medium text-muted-foreground">Grade</th>
                 </tr>
               </thead>
               <tbody>
@@ -165,15 +157,6 @@ export function RunHistoryPanel({ runs, maxScore = 55 }: RunHistoryPanelProps) {
                     </td>
                     <td className="py-2 px-3 text-center font-semibold">
                       {r.score}/{maxScore}
-                    </td>
-                    <td className="py-2 px-3 text-center">
-                      <span
-                        className={`inline-block px-2 py-0.5 rounded text-xs font-semibold border ${gradeBg(
-                          r.letterGrade
-                        )}`}
-                      >
-                        {r.letterGrade}
-                      </span>
                     </td>
                   </tr>
                 ))}

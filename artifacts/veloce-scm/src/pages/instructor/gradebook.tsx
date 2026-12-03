@@ -44,15 +44,6 @@ import {
 import { Skeleton } from "@/components/ui/skeleton";
 import { Badge } from "@/components/ui/badge";
 
-function letterGrade(score: number): string {
-  const pct = (score / 165) * 100;
-  if (pct >= 90) return "A";
-  if (pct >= 80) return "B";
-  if (pct >= 70) return "C";
-  if (pct >= 60) return "D";
-  return "F";
-}
-
 function ModuleStatusIcon({ status }: { status: string }) {
   if (status === "submitted") {
     return (
@@ -200,9 +191,6 @@ export default function Gradebook() {
                   <>
                     {analytics?.avgTotalScore ?? 0}
                     <span className="text-base font-normal text-muted-foreground ml-1">/165</span>
-                    <Badge variant="outline" className="ml-2 text-sm">
-                      {letterGrade(analytics?.avgTotalScore ?? 0)}
-                    </Badge>
                   </>
                 )}
               </h3>
